@@ -1,6 +1,0 @@
-Skill carregada: sim
-Carrosséis gerados: 35 png (5 carrosséis de 7 slides, 1080x1440)
-Capa do Reel gerada: sim (seg, 1080x1920; seg check gerou 6 quadros)
-ffmpeg disponível: sim
-Metricool lido: 15 posts (21 a 26/12/2026, só leitura)
-Erros: ferramenta add_repo não disponível nesta sessão; o repositório já estava clonado e foi usado assim. Nenhum outro erro.
